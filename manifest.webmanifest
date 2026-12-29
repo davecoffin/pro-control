@@ -1,0 +1,9 @@
+{
+  "name": "Pro Control",
+  "short_name": "Pro Control",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#131516",
+  "theme_color": "#131516",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
